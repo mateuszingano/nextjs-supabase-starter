@@ -41,7 +41,7 @@ jobs:
           # Pinned, not `latest`. This job IS the isolation proof, and `latest`
           # makes it non-reproducible: a CLI release can change or break the
           # stack under you with no commit on your side. Bump deliberately.
-          version: 2.106.0
+          version: 2.109.1
       - name: Start local Supabase (applies migrations + seed)
         run: supabase start
       # Local Supabase demo keys are fixed and public — they only work against 127.0.0.1.
